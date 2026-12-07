@@ -24,7 +24,7 @@ num2 = int(input("Enter num2: "))
 result = num1 + num2
 print("Addition: ", result)
 
-
+# ARITHMETIC OPERATORS
 a = 10
 b = 3
 print(a + b)  # 13
@@ -35,7 +35,7 @@ print(a // b) # 3
 print(a % b)  # 1
 print(a ** b) # 1000
 
-
+# RELATIONAL OPERATORS
 a = 20
 b = 10
 print(a == b)
