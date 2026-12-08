@@ -21,6 +21,23 @@ print(a ^ b) #14
 print(a >> b) #0
 print(a << b) #160
 
+a = 12  # Binary: 1100
+b = 7   # Binary: 0111
+
+# 1. Bitwise AND (&) - Only the 3rd bit from right is 1 in both
+print("a & b =", a & b)    # 4  (Binary: 0100)
+# 2. Bitwise OR (|) - All four positions have at least one 1
+print("a | b =", a | b)    # 15 (Binary: 1111)
+# 3. Bitwise XOR (^) - Differs in 1st, 2nd, and 4th positions
+print("a ^ b =", a ^ b)    # 11 (Binary: 1011)
+# 4. Bitwise NOT (~) - Flips all bits: -(12 + 1)
+print("~a =", ~a)          # -13
+# 5. Left Shift (<<) - Shifts bits of 12 left by 2 (12 * 2^2)
+print("a << 2 =", a << 2)  # 48 (Binary: 110000)
+# 6. Right Shift (>>) - Shifts bits of 7 right by 1 (7 // 2^1)
+print("b >> 1 =", b >> 1)  # 3  (Binary: 0011)
+
+
 #ASSIGNMENT OPERATORS
 a = 10
 b = a 
