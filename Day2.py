@@ -57,6 +57,29 @@ print(b) #1.0
 b **= a
 print(b) #1.0
 
+x = 10
+x += 5   #  x = 10 + 5
+print("+= :", x)   # 15
+x = 10
+x -= 3   # x = 10 - 3
+print("-= :", x)   # 7
+x = 10
+x *= 4   # x = 10 * 4
+print("*= :", x)   # 40
+x = 10
+x /= 4   # x = 10 / 4
+print("/= :", x)   # 2.5
+x = 10
+x //= 3  # x = 10 // 3
+print("//=:", x)   # 3
+x = 10
+x %= 3   # x = 10 % 3 (10 divided by 3 leaves a remainder of 1)
+print("%= :", x)   # 1
+x = 10
+x **= 3  # x = 10 ** 3 (10 to the power of 3)
+print("**=:", x)   # 1000
+
+
 #BITWISE ASSIGNMENT OPERATORS
 a = 5        # Binary: 0101
 a &= 3       # 0101 & 0011 = 0001
