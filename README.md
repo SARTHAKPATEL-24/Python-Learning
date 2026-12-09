@@ -12,9 +12,15 @@ On Day 3, I learned about different built-in data types in Python and practiced 
 
 Topics Covered:
 • Numeric Data Types: Integers (int), Floating-point numbers (float), and Complex numbers (complex).
+
 • Boolean Data Type: Understanding True and False values using bool.
+
 • String Data Type: Creating single-line and multi-line strings using single, double, and triple quotes.
+
 • List Data Type: Creating lists, accessing elements using positive and negative indexing, storing multiple data types, and working with nested lists.
+
 • Set Data Type: Creating sets, understanding unique elements, creating empty sets, and performing add and remove operations.
+
 • Tuple Data Type: Creating tuples, accessing elements, understanding single-element tuples, tuple packing, and using the tuple() constructor.
+
 •Dictionary Data Type: Working with key-value pairs, different types of keys and values, and nested dictionaries.
