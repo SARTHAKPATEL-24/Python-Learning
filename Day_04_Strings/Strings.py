@@ -65,3 +65,25 @@ last_letter = language[-1]
 print(last_letter) # n
 second_last = language[-2]
 print(second_last) # o
+
+# Slicing
+language = 'Python'
+# starts at zero index and up to 3 but not include 3
+first_three = language[0 : 3]
+print(first_three) # Pyt
+last_three = language[3 : 6]
+print(last_three) # hon
+# Another way
+last_three = language[-3:]
+print(last_three) # hon
+last_three = language[3:]
+print(last_three) # hon
+
+# Reversing a String
+greeting = 'Hello, World!'
+print(greeting[::-1]) # !dlroW ,olleH
+
+# Skipping Characters While Slicing
+language = 'Python'
+pto = language[0:6:2] #
+print(pto) # Pto
