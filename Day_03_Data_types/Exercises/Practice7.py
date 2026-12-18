@@ -2,4 +2,4 @@
 first_name = 'Sarthak'
 last_name = 'Patel'
 is_compare = first_name > last_name
-print(is_compare) # True
+print(is_compare) # True 
